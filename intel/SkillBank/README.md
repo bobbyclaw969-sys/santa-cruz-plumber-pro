@@ -1,0 +1,1 @@
+# SkillBank (inspired by SkillRL)
